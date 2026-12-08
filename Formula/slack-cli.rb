@@ -2,9 +2,9 @@ class SlackCli < Formula
   desc "Slack workspace tools as a CLI (no daemon, no MCP server process)"
   homepage "https://github.com/paymog/slack-cli"
   url "https://github.com/paymog/slack-cli.git",
-      tag:      "v0.4.0",
-      revision: "001591a9a60b9fed21bd14b4cd67acef2f5af30b"
-  version "0.4.0"
+      tag:      "v0.5.0",
+      revision: "1b62f31cc669780bf5c51c047cbd885e6751d738"
+  version "0.5.0"
 
   depends_on "go" => :build
 
